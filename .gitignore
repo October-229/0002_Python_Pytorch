@@ -1,0 +1,47 @@
+# ==========================================================
+# Python / Jupyter 项目 .gitignore
+# ==========================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---------- 数据集 / 模型权重（体积大，不入库）----------
+# 如需提交小数据集，删掉对应行即可
+data/
+datasets/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.h5
+*.pkl
+*.joblib
+
+# ---------- Claude Code 本机设置 ----------
+.claude/settings.local.json
+
+# ---------- 系统 / 编辑器 ----------
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------- 日志 / 临时 ----------
+*.log
+*.tmp
