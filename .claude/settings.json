@@ -1,0 +1,17 @@
+﻿{
+    "permissions":  {
+                        "allow":  [
+                                      "PowerShell(python -c \"import d2l; print\\(d2l.__version__\\)\")",
+                                      "PowerShell(python -c \"import torch; print\\('torch', torch.__version__\\)\")",
+                                      "PowerShell(python -c \"import d2l.torch as d2l; print\\('train_ch3' , hasattr\\(d2l,'train_ch3'\\)\\); print\\('Animator', hasattr\\(d2l,'Animator'\\)\\); print\\('evaluate_accuracy', hasattr\\(d2l,'evaluate_accuracy'\\)\\); print\\('Trainer', hasattr\\(d2l,'Trainer'\\)\\); print\\('FashionMNIST', hasattr\\(d2l,'FashionMNIST'\\)\\); print\\('load_data_fashion_mnist', hasattr\\(d2l,'load_data_fashion_mnist'\\)\\)\")",
+                                      "PowerShell(python -c \"import inspect; import d2l.torch as d2l; print\\(inspect.signature\\(d2l.Animator.__init__\\)\\); print\\(inspect.signature\\(d2l.Animator.add\\)\\)\")",
+                                      "PowerShell(python -c \"import inspect; from d2l import torch as d2l; print\\(inspect.signature\\(d2l.load_data_fashion_mnist\\)\\); print\\(inspect.getsource\\(d2l.load_data_fashion_mnist\\)\\)\")",
+                                      "PowerShell(python -c \"from d2l import torch as d2l; print\\(d2l.get_dataloader_workers\\(\\)\\)\")",
+                                      "PowerShell(python -m pip install \"d2l==0.17.6\")",
+                                      "PowerShell(python --version)",
+                                      "PowerShell(python -c \"import numpy, matplotlib, pandas; print\\('numpy', numpy.__version__, '| matplotlib', matplotlib.__version__, '| pandas', pandas.__version__\\)\")",
+                                      "PowerShell(python -c \"import inspect; import d2l.torch as d2l; print\\(inspect.getsource\\(d2l.train_ch3\\)\\)\")"
+                                  ]
+                    }
+}
+
